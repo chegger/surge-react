@@ -1,0 +1,36 @@
+{
+  "name": "@surge-search/react",
+  "version": "0.0.1",
+  "description": "Add an AI search bar to your website in minutes",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "dev": "tsup src/index.tsx --watch",
+    "build": "tsup src/index.tsx --format cjs,esm --dts",
+    "lint": "eslint src/"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "keywords": [
+    "search",
+    "ai",
+    "react",
+    "site-search",
+    "surge-search"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chegger/surge.git",
+    "directory": "packages/react-sdk"
+  }
+}
