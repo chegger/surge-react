@@ -1,36 +1,39 @@
 {
   "name": "@surge-search/react",
-  "version": "0.0.1",
-  "description": "Add an AI search bar to your website in minutes",
-  "main": "dist/index.js",
-  "module": "dist/index.mjs",
-  "types": "dist/index.d.ts",
-  "files": [
-    "dist"
-  ],
-  "publishConfig": {
-    "access": "public"
+  "version": "0.1.0",
+  "description": "React provider and hooks for Surge AI search. Headless, TypeScript-first.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
   },
+  "files": ["dist", "README.md"],
+  "publishConfig": { "access": "public" },
   "scripts": {
-    "dev": "tsup src/index.tsx --watch",
-    "build": "tsup src/index.tsx --format cjs,esm --dts",
-    "lint": "eslint src/"
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
   },
   "peerDependencies": {
-    "react": ">=18",
-    "react-dom": ">=18"
+    "react": ">=18"
   },
-  "keywords": [
-    "search",
-    "ai",
-    "react",
-    "site-search",
-    "surge-search"
-  ],
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "react": "^19.0.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.0"
+  },
+  "keywords": ["search", "ai", "react", "site-search", "surge", "semantic-search", "headless"],
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/chegger/surge.git",
-    "directory": "packages/react-sdk"
-  }
+    "url": "https://github.com/chegger/surge-react.git"
+  },
+  "homepage": "https://github.com/chegger/surge-react#readme"
 }
